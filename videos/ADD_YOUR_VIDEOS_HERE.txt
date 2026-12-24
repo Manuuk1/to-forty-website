@@ -1,0 +1,6 @@
+TO FORTY SERVICE MEDIA NUMBERING
+================================
+Odd-numbered services use videos: 01 Delivery & Transport, 03 Office Removals, 05 Dump Runs, 07 Single-item Pickups.
+Even-numbered services use images: 02 House Removals, 04 Rubbish Removal, 06 Cleaning, 08 Cleanups.
+
+The upload controls on the service cards let you select files and preview them in your current browser. This static website does not send files to a server or save them for other visitors. For permanent publishing, place the selected image/video files in the website folder, update the media paths in index.html (or use the file names described in the README), then redeploy the website. For true online uploads from an admin dashboard, connect a backend or cloud storage service.
